@@ -1,0 +1,284 @@
+/*!
+*    ______ _       _   _
+*    |  ____| |     | | (_)
+*    | |__  | | __ _| |_ _  ___ ___  _ __
+*    |  __| | |/ _` | __| |/ __/ _ \| '_ \
+*    | |    | | (_| | |_| | (_| (_) | | | |
+*    |_|    |_|\__,_|\__|_|\___\___/|_| |_|
+*
+*         https://www.flaticon.com
+*/
+
+@font-face {
+    font-family: "flaticon_restaurant";
+    src: url("flaticon_restaurant2bd4.woff2?d1304a0fb3ad300ed0dc32acff29233c") format("woff2"),
+url("flaticon_restaurant2bd4.woff?d1304a0fb3ad300ed0dc32acff29233c") format("woff"),
+url("flaticon_restaurant2bd4.eot?d1304a0fb3ad300ed0dc32acff29233c#iefix") format("embedded-opentype"),
+url("flaticon_restaurant2bd4.ttf?d1304a0fb3ad300ed0dc32acff29233c") format("truetype"),
+url("flaticon_restaurant2bd4.svg?d1304a0fb3ad300ed0dc32acff29233c#flaticon_restaurant") format("svg")
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon_restaurant !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.flaticon-loupe:before {
+    content: "\f101";
+}
+.flaticon-shopping-bag:before {
+    content: "\f102";
+}
+.flaticon-shopping-cart:before {
+    content: "\f103";
+}
+.flaticon-check:before {
+    content: "\f104";
+}
+.flaticon-checked:before {
+    content: "\f105";
+}
+.flaticon-location:before {
+    content: "\f106";
+}
+.flaticon-back:before {
+    content: "\f107";
+}
+.flaticon-next:before {
+    content: "\f108";
+}
+.flaticon-market:before {
+    content: "\f109";
+}
+.flaticon-calendar:before {
+    content: "\f10a";
+}
+.flaticon-schedule:before {
+    content: "\f10b";
+}
+.flaticon-check-1:before {
+    content: "\f10c";
+}
+.flaticon-linkedin:before {
+    content: "\f10d";
+}
+.flaticon-right:before {
+    content: "\f10e";
+}
+.flaticon-down-arrow:before {
+    content: "\f10f";
+}
+.flaticon-sms:before {
+    content: "\f110";
+}
+.flaticon-circle:before {
+    content: "\f111";
+}
+.flaticon-play-button-arrowhead:before {
+    content: "\f112";
+}
+.flaticon-bottom-right:before {
+    content: "\f113";
+}
+.flaticon-quote:before {
+    content: "\f114";
+}
+.flaticon-facebook:before {
+    content: "\f115";
+}
+.flaticon-placeholder:before {
+    content: "\f116";
+}
+.flaticon-location-1:before {
+    content: "\f117";
+}
+.flaticon-check-2:before {
+    content: "\f118";
+}
+.flaticon-delete:before {
+    content: "\f119";
+}
+.flaticon-quote-1:before {
+    content: "\f11a";
+}
+.flaticon-email:before {
+    content: "\f11b";
+}
+.flaticon-mail:before {
+    content: "\f11c";
+}
+.flaticon-instagram:before {
+    content: "\f11d";
+}
+.flaticon-right-up:before {
+    content: "\f11e";
+}
+.flaticon-linkedin-1:before {
+    content: "\f11f";
+}
+.flaticon-pinterest:before {
+    content: "\f120";
+}
+.flaticon-pinterest-1:before {
+    content: "\f121";
+}
+.flaticon-chat:before {
+    content: "\f122";
+}
+.flaticon-cart:before {
+    content: "\f123";
+}
+.flaticon-shopping-cart-1:before {
+    content: "\f124";
+}
+.flaticon-cancel:before {
+    content: "\f125";
+}
+.flaticon-text:before {
+    content: "\f126";
+}
+.flaticon-pause:before {
+    content: "\f127";
+}
+.flaticon-phone-call:before {
+    content: "\f128";
+}
+.flaticon-maps-and-flags:before {
+    content: "\f129";
+}
+.flaticon-next-1:before {
+    content: "\f12a";
+}
+.flaticon-send:before {
+    content: "\f12b";
+}
+.flaticon-youtube:before {
+    content: "\f12c";
+}
+.flaticon-instagram-1:before {
+    content: "\f12d";
+}
+.flaticon-checkmark:before {
+    content: "\f12e";
+}
+.flaticon-right-arrow:before {
+    content: "\f12f";
+}
+.flaticon-quote-2:before {
+    content: "\f130";
+}
+.flaticon-user:before {
+    content: "\f131";
+}
+.flaticon-chat-1:before {
+    content: "\f132";
+}
+.flaticon-calendar-1:before {
+    content: "\f133";
+}
+.flaticon-star:before {
+    content: "\f134";
+}
+.flaticon-star-1:before {
+    content: "\f135";
+}
+.flaticon-booking:before {
+    content: "\f136";
+}
+.flaticon-wifi:before {
+    content: "\f137";
+}
+.flaticon-tablecloth:before {
+    content: "\f138";
+}
+.flaticon-dining:before {
+    content: "\f139";
+}
+.flaticon-chef:before {
+    content: "\f13a";
+}
+.flaticon-location-2:before {
+    content: "\f13b";
+}
+.flaticon-phone-call-1:before {
+    content: "\f13c";
+}
+.flaticon-mail-1:before {
+    content: "\f13d";
+}
+.flaticon-facebook-1:before {
+    content: "\f13e";
+}
+.flaticon-tik-tok:before {
+    content: "\f13f";
+}
+.flaticon-youtube-1:before {
+    content: "\f140";
+}
+.flaticon-twitter:before {
+    content: "\f141";
+}
+.flaticon-restaurant:before {
+    content: "\f142";
+}
+.flaticon-tray:before {
+    content: "\f143";
+}
+.flaticon-cafe:before {
+    content: "\f144";
+}
+.flaticon-cooking:before {
+    content: "\f145";
+}
+.flaticon-chef-1:before {
+    content: "\f146";
+}
+.flaticon-chef-2:before {
+    content: "\f147";
+}
+.flaticon-coffee-cup:before {
+    content: "\f148";
+}
+.flaticon-coffee:before {
+    content: "\f149";
+}
+.flaticon-5-stars:before {
+    content: "\f14a";
+}
+.flaticon-room-service:before {
+    content: "\f14b";
+}
+.flaticon-waiter:before {
+    content: "\f14c";
+}
+.flaticon-burger:before {
+    content: "\f14d";
+}
+.flaticon-menu:before {
+    content: "\f14e";
+}
+.flaticon-down-arrow-1:before {
+    content: "\f14f";
+}
+.flaticon-facebook-app-symbol:before {
+    content: "\f150";
+}
+.flaticon-twitter-1:before {
+    content: "\f151";
+}
+.flaticon-instagram-2:before {
+    content: "\f152";
+}
+.flaticon-medal:before {
+    content: "\f153";
+}
+.flaticon-restaurant-1:before {
+    content: "\f154";
+}
+
